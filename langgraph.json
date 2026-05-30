@@ -1,0 +1,8 @@
+{
+    "runtime": "local",
+    "dependencies": ["."],
+    "graphs": {
+      "domain_expert": "studio:graph"
+    }
+  }
+  

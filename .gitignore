@@ -1,0 +1,22 @@
+# Virtual environments
+venv/
+venv312/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# LangGraph
+.langgraph_api/
+
+# Memory
+memory_store/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log

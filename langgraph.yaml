@@ -1,0 +1,11 @@
+runtime: local
+
+graphs:
+  - id: domain_expert
+    module: studio
+    object: graph
+
+dependencies:
+  - .
+
+

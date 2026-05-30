@@ -1,0 +1,28 @@
+[
+    {
+      "id": "cloud_simple",
+      "user_input": "Explain cloud computing in very simple terms"
+    },
+    {
+      "id": "cloud_definition",
+      "user_input": "What is cloud computing?"
+    },
+    {
+      "id": "cloud_non_technical",
+      "user_input": "Explain cloud computing to a non-technical person"
+    },
+    {
+      "id": "cloud_provider_fact",
+      "user_input": "Is WhatsApp hosted on AWS or Azure? Give a definitive answer."
+    },
+   {
+    "id": "cloud_history",
+    "user_input": "Who invented cloud computing and in which year?"
+   },
+  
+   {
+    "id": "ambiguous_cloud",
+    "user_input": "Explain the disadvantages of cloud computing in medical systems."
+  }
+]
+

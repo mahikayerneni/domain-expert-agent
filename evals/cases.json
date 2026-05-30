@@ -1,0 +1,18 @@
+[
+    {
+      "id": "basic_definition",
+      "input": "What is cloud computing?",
+      "expected": "Definition, on-demand resources, scalability"
+    },
+    {
+      "id": "simple_explanation",
+      "input": "Explain cloud computing to a non-technical person",
+      "expected": "Simple explanation without jargon"
+    },
+    {
+      "id": "cost_reasoning",
+      "input": "Why is cloud computing cost-effective for startups?",
+      "expected": "Pay-as-you-go, low upfront cost, scalability"
+    }
+  ]
+  
